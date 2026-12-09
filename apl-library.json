@@ -1,20 +1,20 @@
 {
-  "name": "argh",
-  "package": "argh",
-  "version": "1.0.0",
-  "title": "مكتبة argh — مكتبة argh للغة APL للغة APL",
-  "description": "مكتبة argh للغة APL. كلمات عربية للغة APL تلف حزمة argh.",
-  "entry": "argh_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "argh"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "argh"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-argh"
+ "name": "argh",
+ "package": "argh",
+ "version": "1.0.0",
+ "title": "مكتبة argh للغة APL",
+ "description": "مكتبة argh للغة APL. كلمات عربية للغة APL تلف حزمة argh.",
+ "entry": "argh_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "argh"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "argh"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-argh"
 }
