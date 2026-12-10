@@ -3,7 +3,7 @@
  "package": "argh",
  "version": "1.0.0",
  "title": "مكتبة argh للغة APL",
- "description": "مكتبة argh للغة APL. كلمات عربية للغة APL تلف حزمة argh.",
+ "description": "تحويل دوال بايثون إلى أوامر طرفية بأسماء عربية: تجميع الأوامر والأوامر الفرعية.",
  "entry": "argh_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
